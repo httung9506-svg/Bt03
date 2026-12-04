@@ -1,0 +1,14 @@
+<%- include('partials/header', { title }) %>
+<section class="panel narrow">
+  <h1>Đăng nhập quản trị</h1>
+  <p>Nhập mã truy cập để mở trang quản trị.</p>
+  <% if (error) { %><div class="alert"><%= error %></div><% } %>
+  <form method="POST" action="/admin/login">
+    <label>Mã truy cập
+      <input type="password" name="accessCode" required placeholder="Nhập mã truy cập">
+    </label>
+    <button class="button" type="submit">Đăng nhập</button>
+  </form>
+  <p class="hint">Mã demo khi thực hành: 123456</p>
+</section>
+<%- include('partials/footer') %>

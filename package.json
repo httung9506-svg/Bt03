@@ -1,0 +1,13 @@
+{
+  "name": "bt03-access-monitor",
+  "version": "1.0.0",
+  "description": "He thong giam sat truy cap bang Express",
+  "main": "app.js",
+  "scripts": { "start": "node app.js", "dev": "nodemon app.js" },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  },
+  "devDependencies": { "nodemon": "^3.1.9" }
+}

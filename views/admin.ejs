@@ -1,0 +1,10 @@
+<%- include('partials/header', { title }) %>
+<section class="panel">
+  <h1>Trang quản trị</h1>
+  <p><strong>Truy cập thành công.</strong> Bạn đã đăng nhập bằng mã truy cập giả lập.</p>
+  <p>Trang này được bảo vệ bởi middleware kiểm tra phiên đăng nhập.</p>
+  <form method="POST" action="/admin/logout">
+    <button class="button secondary" type="submit">Đăng xuất</button>
+  </form>
+</section>
+<%- include('partials/footer') %>

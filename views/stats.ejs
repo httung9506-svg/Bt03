@@ -1,0 +1,9 @@
+<%- include('partials/header', { title }) %>
+<section class="panel">
+  <h1>Thống kê truy cập</h1>
+  <p>Số lượng yêu cầu HTTP server đã nhận kể từ khi ứng dụng khởi động:</p>
+  <div class="number"><%= requestCount %></div>
+  <p class="hint">Bộ đếm được lưu trong bộ nhớ và sẽ trở về 0 khi khởi động lại server.</p>
+  <a href="/" class="button secondary">Quay lại trang chủ</a>
+</section>
+<%- include('partials/footer') %>
